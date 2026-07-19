@@ -1,0 +1,1914 @@
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+
+body{
+
+    font-family:'Poppins', sans-serif;
+
+    color:white;
+
+    overflow-x:hidden;
+
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #08152f,
+
+        #142957,
+
+        #1c315f
+
+    );
+
+    min-height:100vh;
+
+}
+
+
+
+/* =========================
+   STAR BACKGROUND
+========================= */
+
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+
+    background-image:
+
+    radial-gradient(circle, rgba(255,255,255,.9) 1px, transparent 1.5px),
+
+    radial-gradient(circle, rgba(190,220,255,.8) 1.5px, transparent 2px),
+
+    radial-gradient(circle, rgba(255,255,255,.6) 2px, transparent 3px);
+
+
+
+    background-size:
+
+    70px 70px,
+
+    130px 130px,
+
+    220px 220px;
+
+
+
+    background-position:
+
+    20px 30px,
+
+    80px 100px,
+
+    10px 150px;
+
+
+
+    opacity:.35;
+
+
+    animation:
+
+    starsMove 35s linear infinite,
+
+    starTwinkle 5s ease-in-out infinite alternate;
+
+
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+
+
+@keyframes starsMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-120px);
+
+    }
+
+}
+
+
+
+@keyframes starTwinkle{
+
+    from{
+
+        opacity:.25;
+
+    }
+
+
+    to{
+
+        opacity:.55;
+
+    }
+
+}
+
+
+
+
+
+
+/* =========================
+   TEXT
+========================= */
+
+
+h1,h2{
+
+    font-family:'Dancing Script', cursive;
+
+}
+
+
+
+
+
+section{
+
+    min-height:100vh;
+
+    padding:120px 8%;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+}
+
+
+
+
+
+/* =========================
+   LOADING SCREEN
+========================= */
+
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+
+    background:#08152f;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+
+    z-index:9999;
+
+}
+
+
+
+.loader-heart{
+
+    font-size:80px;
+
+    animation:
+
+    heartbeat 1s infinite;
+
+}
+
+
+
+#loader h2{
+
+    color:#ff9fbd;
+
+}
+
+
+
+@keyframes heartbeat{
+
+    50%{
+
+        transform:scale(1.2);
+
+    }
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+
+header{
+
+    position:fixed;
+
+    width:100%;
+
+    top:0;
+
+    padding:20px 8%;
+
+    z-index:1000;
+
+}
+
+
+
+nav{
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+    padding:15px 30px;
+
+
+    background:
+
+    rgba(255,255,255,.12);
+
+
+
+    backdrop-filter:blur(15px);
+
+
+
+    border-radius:40px;
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.2);
+
+}
+
+
+
+.logo{
+
+    color:#ff9fbd;
+
+    font-size:25px;
+
+    font-weight:bold;
+
+}
+
+
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:25px;
+
+}
+
+
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+
+
+nav a:hover{
+
+    color:#ff9fbd;
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   HERO
+========================= */
+
+
+.hero{
+
+    text-align:center;
+
+}
+
+
+
+.hero h1{
+
+
+    font-size:80px;
+
+
+    color:#ff9fbd;
+
+
+
+    text-shadow:
+
+    0 0 20px rgba(255,159,189,.5);
+
+}
+
+
+
+.hero h2{
+
+    font-family:'Poppins';
+
+    margin-top:20px;
+
+}
+
+
+
+.hero p{
+
+    max-width:650px;
+
+    margin:30px auto;
+
+    line-height:2;
+
+}
+
+
+
+
+
+
+
+/* =========================
+   BUTTON
+========================= */
+
+
+.btn,
+button{
+
+
+    padding:15px 40px;
+
+
+    border:none;
+
+
+    border-radius:50px;
+
+
+    background:#ff6f9f;
+
+
+    color:white;
+
+
+    text-decoration:none;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.btn:hover,
+button:hover{
+
+
+    transform:translateY(-5px);
+
+
+    background:#ff4d88;
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   GLASSMORPHISM CARD
+========================= */
+
+
+.glass-card{
+
+
+    width:100%;
+
+
+    max-width:1000px;
+
+
+    padding:45px;
+
+
+    border-radius:35px;
+
+
+
+    background:
+
+    rgba(255,255,255,.16);
+
+
+
+    backdrop-filter:
+
+    blur(18px);
+
+
+
+    -webkit-backdrop-filter:
+
+    blur(18px);
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.3);
+
+
+
+    box-shadow:
+
+
+    0 15px 40px rgba(0,0,0,.25);
+
+
+
+    text-align:center;
+
+
+    transition:.4s;
+
+}
+
+
+
+.glass-card:hover{
+
+
+    transform:
+
+    translateY(-5px);
+
+
+    background:
+
+    rgba(255,255,255,.22);
+
+}
+
+
+
+.glass-card h2{
+
+    color:#ff9fbd;
+
+    font-size:38px;
+
+}
+
+
+
+.glass-card h1{
+
+    font-size:55px;
+
+}
+
+
+
+.glass-card p{
+
+    line-height:2;
+
+}
+
+
+
+
+
+
+
+/* =========================
+   TIMER
+========================= */
+
+
+.timer{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+
+    gap:20px;
+
+    margin-top:40px;
+
+}
+
+
+
+.timer div{
+
+
+    padding:30px;
+
+
+    min-width:120px;
+
+
+    background:
+
+    rgba(255,255,255,.12);
+
+
+
+    border-radius:20px;
+
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+
+.timer span{
+
+
+    font-size:40px;
+
+
+    color:#ff9fbd;
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   MEMORY CARDS
+========================= */
+
+
+.cards{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(220px,1fr));
+
+
+    gap:25px;
+
+
+    margin-top:40px;
+
+}
+
+
+
+.memory-card{
+
+
+    padding:35px;
+
+
+    background:
+
+    rgba(255,255,255,.14);
+
+
+
+    backdrop-filter:blur(15px);
+
+
+
+    border-radius:25px;
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.25);
+
+
+
+    transition:.3s;
+
+}
+
+
+
+.memory-card:hover{
+
+
+    transform:
+
+    translateY(-8px);
+
+
+    background:
+
+    rgba(255,255,255,.25);
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   GALLERY
+========================= */
+
+
+.gallery{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(220px,1fr));
+
+
+    gap:25px;
+
+
+    margin-top:40px;
+
+}
+
+
+
+.gallery-img{
+
+
+    width:100%;
+
+
+    height:250px;
+
+
+    object-fit:cover;
+
+
+    border-radius:25px;
+
+
+    transition:.4s;
+
+}
+
+
+
+.gallery-img:hover{
+
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+
+.heart{
+
+
+    position:fixed;
+
+
+    bottom:-30px;
+
+
+    color:#ff9fbd;
+
+
+    opacity:.35;
+
+
+    font-size:30px;
+
+
+    pointer-events:none;
+
+
+    animation:
+
+    floatHeart 8s linear infinite;
+
+}
+
+
+
+@keyframes floatHeart{
+
+
+    from{
+
+        transform:
+
+        translateY(0);
+
+    }
+
+
+    to{
+
+        transform:
+
+        translateY(-120vh);
+
+    }
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   IMAGE POPUP
+========================= */
+
+
+.image-popup{
+
+
+    position:fixed;
+
+
+    inset:0;
+
+
+    background:
+
+    rgba(0,0,0,.8);
+
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    z-index:9999;
+
+}
+
+
+
+.image-popup img{
+
+
+    max-width:90%;
+
+
+    max-height:90%;
+
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+
+footer{
+
+
+    padding:50px;
+
+
+    text-align:center;
+
+
+    background:
+
+    rgba(0,0,0,.3);
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+
+@media(max-width:768px){
+
+
+    section{
+
+        padding:100px 5%;
+
+    }
+
+
+
+    header{
+
+        padding:15px;
+
+    }
+
+
+
+    nav{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:15px;
+
+    }
+
+
+
+    .hero h1{
+
+        font-size:45px;
+
+    }
+
+
+
+    .glass-card{
+
+        padding:30px 20px;
+
+        border-radius:25px;
+
+    }
+
+
+
+    .glass-card h1{
+
+        font-size:38px;
+
+    }
+
+
+
+    .glass-card h2{
+
+        font-size:30px;
+
+    }
+
+
+
+    .timer div{
+
+        min-width:90px;
+
+        padding:20px;
+
+    }
+
+
+
+    .timer span{
+
+        font-size:30px;
+
+    }
+
+
+
+    .gallery-img{
+
+        height:200px;
+
+    }
+
+
+}
+/* =========================
+   SHOOTING STAR DESIGN
+========================= */
+
+.shooting-star{
+
+    position:fixed;
+
+
+    width:140px;
+
+    height:3px;
+
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        rgba(255,255,255,0),
+
+        rgba(255,255,255,.95)
+
+    );
+
+
+    border-radius:50%;
+
+
+    transform:rotate(-35deg);
+
+
+    filter:
+
+    drop-shadow(
+
+        0 0 8px white
+
+    );
+
+
+    pointer-events:none;
+
+
+    z-index:5;
+
+
+    animation:
+
+    shootingStar 3s linear forwards;
+
+}
+
+
+
+
+
+.shooting-star::after{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    right:0;
+
+
+    top:-2px;
+
+
+    width:6px;
+
+
+    height:6px;
+
+
+    background:white;
+
+
+    border-radius:50%;
+
+
+    box-shadow:
+
+    0 0 15px white;
+
+
+}
+
+
+
+
+
+@keyframes shootingStar{
+
+
+    0%{
+
+        transform:
+
+        translate(0,0)
+
+        rotate(-35deg);
+
+
+        opacity:0;
+
+    }
+
+
+
+    10%{
+
+
+        opacity:1;
+
+    }
+
+
+
+    100%{
+
+
+        transform:
+
+        translate(-450px,450px)
+
+        rotate(-35deg);
+
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   STAR IMPROVEMENT
+========================= */
+
+
+body::before{
+
+
+    background-image:
+
+
+    radial-gradient(
+
+        circle,
+
+        rgba(255,255,255,.95) 1px,
+
+        transparent 1.5px
+
+    ),
+
+
+    radial-gradient(
+
+        circle,
+
+        rgba(180,220,255,.85) 2px,
+
+        transparent 3px
+
+    ),
+
+
+    radial-gradient(
+
+        circle,
+
+        rgba(255,210,230,.7) 1px,
+
+        transparent 2px
+
+    );
+
+
+    background-size:
+
+
+    80px 80px,
+
+    160px 160px,
+
+    230px 230px;
+
+
+    background-position:
+
+
+    20px 30px,
+
+    80px 120px,
+
+    40px 200px;
+
+
+    animation:
+
+
+    starsMove 35s linear infinite,
+
+    starTwinkle 6s ease-in-out infinite alternate;
+
+
+}
+
+
+
+
+@keyframes starTwinkle{
+
+
+    from{
+
+        opacity:.25;
+
+    }
+
+
+    to{
+
+        opacity:.55;
+
+    }
+
+}
+
+
+
+
+
+
+
+/* =========================
+   GLASS CARD POLISH
+========================= */
+
+
+.glass-card{
+
+
+    background:
+
+    rgba(255,255,255,.13);
+
+
+    backdrop-filter:
+
+    blur(20px);
+
+
+
+    -webkit-backdrop-filter:
+
+    blur(20px);
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.3);
+
+
+
+    box-shadow:
+
+
+    0 15px 40px
+
+    rgba(0,0,0,.25),
+
+
+    inset 0 0 20px
+
+    rgba(255,255,255,.05);
+
+
+}
+
+
+
+
+
+.memory-card{
+
+
+    background:
+
+    rgba(255,255,255,.12);
+
+
+    backdrop-filter:
+
+    blur(15px);
+
+
+    -webkit-backdrop-filter:
+
+    blur(15px);
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.25);
+
+
+
+    box-shadow:
+
+
+    0 10px 25px
+
+    rgba(0,0,0,.2);
+
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   MOBILE SHOOTING STAR
+========================= */
+
+
+@media(max-width:768px){
+
+
+    .shooting-star{
+
+        width:90px;
+
+    }
+
+
+}
+/* =========================
+   SHOOTING STAR EFFECT
+========================= */
+
+
+.shooting-star{
+
+    position:fixed;
+
+    top:20%;
+
+    left:110%;
+
+
+    width:160px;
+
+    height:3px;
+
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.9)
+
+    );
+
+
+    border-radius:50%;
+
+
+    transform:rotate(-35deg);
+
+
+    filter:
+
+    drop-shadow(
+
+        0 0 8px white
+
+    );
+
+
+    pointer-events:none;
+
+
+    z-index:10;
+
+
+    animation:
+
+    shootingStar 2.5s ease-out forwards;
+
+}
+
+
+
+
+.shooting-star::after{
+
+    content:"";
+
+
+    position:absolute;
+
+
+    right:0;
+
+
+    top:-3px;
+
+
+    width:8px;
+
+
+    height:8px;
+
+
+    border-radius:50%;
+
+
+    background:white;
+
+
+    box-shadow:
+
+    0 0 15px white,
+
+    0 0 30px #b8d8ff;
+
+}
+
+
+
+
+
+@keyframes shootingStar{
+
+
+    0%{
+
+        transform:
+
+        translate(0,0)
+
+        rotate(-35deg);
+
+
+        opacity:0;
+
+    }
+
+
+
+    15%{
+
+        opacity:1;
+
+    }
+
+
+
+    100%{
+
+        transform:
+
+        translate(-130vw,80vh)
+
+        rotate(-35deg);
+
+
+        opacity:0;
+
+    }
+
+}
+/* =========================
+   SCROLL REVEAL ANIMATION
+========================= */
+
+
+.glass-card{
+
+    opacity:0;
+
+    transform:
+
+    translateY(60px);
+
+
+    transition:
+
+    opacity 1s ease,
+
+    transform 1s ease;
+
+}
+
+
+
+.glass-card.show{
+
+    opacity:1;
+
+
+    transform:
+
+    translateY(0);
+
+}
+/* =========================
+   SECRET LOVE GATE
+========================= */
+
+
+#loveGate{
+
+
+    position:fixed;
+
+
+    inset:0;
+
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #08152f,
+
+        #142957,
+
+        #1c315f
+
+    );
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    z-index:99999;
+
+
+}
+
+
+
+
+
+.gate-card{
+
+
+    width:90%;
+
+
+    max-width:500px;
+
+
+    padding:45px;
+
+
+    text-align:center;
+
+
+
+    background:
+
+    rgba(255,255,255,.15);
+
+
+
+    backdrop-filter:
+
+    blur(20px);
+
+
+
+    border-radius:35px;
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.3);
+
+
+
+    box-shadow:
+
+    0 20px 50px rgba(0,0,0,.3);
+
+
+
+}
+
+
+
+.gate-card h1{
+
+
+    color:#ff9fbd;
+
+
+    font-size:55px;
+
+
+}
+
+
+
+.gate-card h2{
+
+
+    margin:20px 0;
+
+
+}
+
+
+
+.gate-card p{
+
+
+    line-height:2;
+
+
+}
+
+
+
+
+#secretPassword{
+
+
+    width:100%;
+
+
+    padding:15px;
+
+
+    margin:25px 0;
+
+
+    border-radius:30px;
+
+
+    border:none;
+
+
+    outline:none;
+
+
+    text-align:center;
+
+
+    font-size:16px;
+
+
+}
+
+
+
+
+#wrongPassword{
+
+
+    color:#ff9fbd;
+
+
+    margin-top:15px;
+
+
+}
+
+
+
+
+body.locked{
+
+
+    overflow:hidden;
+
+}
+
+
+
+#loveGate.hide{
+
+
+    animation:
+
+    gateDisappear 1s forwards;
+
+}
+
+
+
+@keyframes gateDisappear{
+
+
+    to{
+
+
+        opacity:0;
+
+        visibility:hidden;
+
+    }
+
+
+}
+/* =========================
+   MEMORY IMAGE CAPTION DESIGN
+========================= */
+
+.memory-item{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+}
+
+
+.memory-item .gallery-img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.5s;
+
+}
+
+
+
+.caption-overlay{
+
+    position:absolute;
+
+    bottom:0;
+
+    left:0;
+
+    width:100%;
+
+    padding:25px 20px;
+
+
+    background:
+
+    linear-gradient(
+
+        transparent,
+
+        rgba(0,0,0,.85)
+
+    );
+
+
+    color:white;
+
+
+    transform:translateY(0);
+
+    opacity:1;
+
+
+    transition:.5s;
+
+}
+
+
+
+.caption-overlay p{
+
+    line-height:1.6;
+
+    font-size:14px;
+
+}
+
+
+/* DESKTOP EFFECT */
+
+@media(min-width:769px){
+
+
+    .caption-overlay{
+
+        transform:translateY(100%);
+
+        opacity:0;
+
+    }
+
+
+
+    .memory-item:hover .caption-overlay{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+
+
+    .memory-item:hover .gallery-img{
+
+        transform:scale(1.08);
+
+    }
+
+}
+/* MEMORY CAPTION STYLE */
+
+.gallery .memory-item .caption-overlay p{
+
+    font-family:'Poppins', sans-serif !important;
+
+    font-size:16px !important;
+
+    font-weight:500;
+
+    letter-spacing:.5px;
+
+    line-height:1.8;
+
+    color:#ffe6ef;
+
+    text-shadow:
+    0 0 8px rgba(255,159,189,.5);
+
+}
+/* =========================
+   GLOBAL STORY TEXT STYLE
+========================= */
+
+.glass-card p,
+.hero p,
+footer p{
+
+    font-family:'Poppins', sans-serif !important;
+
+    font-size:16px;
+
+    font-weight:500;
+
+    letter-spacing:.3px;
+
+    line-height:1.8;
+
+    color:#ffe6ef;
+
+    text-shadow:
+    0 0 8px rgba(255,159,189,.35);
+
+}
